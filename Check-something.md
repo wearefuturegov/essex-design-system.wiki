@@ -5,24 +5,23 @@ Check enables a person who needs to look up a piece of information and understan
 
 
 
-# When you might use it
-## Scenarios
+# When you might use it - Scenarios
 
 **To find something**
 
 Description: If a person needs to find and locate services
 
-Check what is best for me for my location/needs(?)
+### Check what is best for me for my location/needs(?)
 
 Description:
 
-Use this if
-ddd
+Use this when:
 
 Examples:
-Find childcare
-Find a library event
-Find services for SEN
+* Find childcare
+* Find a library event
+* Find services for SEN
+
 Check a specific type of information
 Description:
 Examples:
