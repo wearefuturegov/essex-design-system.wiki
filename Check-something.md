@@ -7,11 +7,11 @@ It enables a person who needs to look up information and understand if it applie
 
 # When you might use it - Scenarios
 
-## To find something
+## Scenario: To find something
 
 Description: If a person needs to find and locate services
 
-### Scenario: Check what is best for me for my location/needs(?)
+### Check what is best for me for my location/needs(?)
 
 Description:
 
@@ -22,7 +22,7 @@ Examples:
 * Find a library event
 * Find services for SEN
 
-### Scenario: Check to find a specific type of information
+### Check to find a specific type of information
 
 Description:
 
@@ -32,7 +32,7 @@ Examples:
 Find a councillor
 
 
-###  Scenario: Check what is nearest
+### Check what is nearest
 
 Description:
 
@@ -42,11 +42,11 @@ Find a recycling centre
 Apply for a school place - step 01: Find a school
 https://get-information-schools.service.gov.uk 
 
-## To understand something
+##  Scenario: To understand something
 
 Description:
 
-### Scenario: Check the risk of something
+### Check the risk of something
 
 Description:	
 
@@ -54,7 +54,7 @@ Examples:
 
 Check risk of flooding
 
-###  Scenario: Check the status or progress of something
+###  Check the status or progress of something
 
 Description:	
 Examples
@@ -72,11 +72,11 @@ Apply for a school place - step 02: Apply
 
 Apply for a school place - step 05: Get onto waiting list
 
-## Check before you use a service
+##  Scenario: Check before you use a service
 
 Description:	
 
-### Scenario: Check before you apply
+### Check before you apply
 
 Description:	
 
