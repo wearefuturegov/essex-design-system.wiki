@@ -1,5 +1,5 @@
 # What it is
-It enables a person who needs to look up information and understand if it applies to them or their circumstances. The information might be about eligibility, status, location etc. When an eligibility check can be done autonomously, it should considered as part of this pattern.  
+It enables a person who needs to look up information and understand if it applies to them or their circumstances. The information might be about eligibility, status, location etc. When an eligibility check can be done autonomously, it should be considered as part of this pattern.  
 
 # When to use this pattern
 
@@ -11,7 +11,7 @@ It enables a person who needs to look up information and understand if it applie
 
 Description: If a person needs to find and locate services
 
-**Check what is best for me for my location/needs(?)**
+### Scenario: Check what is best for me for my location/needs(?)
 
 Description:
 
@@ -22,7 +22,7 @@ Examples:
 * Find a library event
 * Find services for SEN
 
-**Check to find a specific type of information**
+### Scenario: Check to find a specific type of information
 
 Description:
 
@@ -32,7 +32,7 @@ Examples:
 Find a councillor
 
 
-**Check what is nearest**
+###  Scenario: Check what is nearest
 
 Description:
 
@@ -46,7 +46,7 @@ https://get-information-schools.service.gov.uk
 
 Description:
 
-### Check the risk of something
+### Scenario: Check the risk of something
 
 Description:	
 
@@ -54,7 +54,7 @@ Examples:
 
 Check risk of flooding
 
-Check the status or progress of something
+###  Scenario: Check the status or progress of something
 
 Description:	
 Examples
@@ -73,9 +73,10 @@ Apply for a school place - step 02: Apply
 Apply for a school place - step 05: Get onto waiting list
 
 ## Check before you use a service
+
 Description:	
 
-## Check before you apply
+### Scenario: Check before you apply
 
 Description:	
 
@@ -85,7 +86,7 @@ Check if eligible for a blue badge
 
 Check if I have to pay for care
 
-### How a service works
+How a service works
 
 Description:	
 
@@ -99,6 +100,8 @@ Check how, where and what to recycle
 
 # Related patterns and interdependencies
 
+Tell something
+Apply for something
 
 
 # Related research
