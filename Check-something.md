@@ -1,6 +1,8 @@
 # What it is
 It enables a person who needs to look up information and understand if it applies to them or their circumstances. The information might be about eligibility, status, location etc. When an eligibility check can be done autonomously, it should be considered as part of this pattern.  
 
+Pattern level: One 
+
 # When to use this pattern
 
 
